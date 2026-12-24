@@ -162,3 +162,6 @@ nav a[aria-current=page]{color:var(--text);font-weight:600}
 .steps p{color:var(--text-2)}
 .centre{text-align:center}
 .centre p{margin:16px auto 24px;color:var(--text-2)}
+
+/* narrow phones: keep the four menu links and theme button on screen */
+@media (max-width:420px){nav{gap:8px}header .end{gap:4px}}
